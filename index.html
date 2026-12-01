@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Umikaze-ga-oka — Shinkai Coastal Railway Papercraft</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100dvh; overflow: hidden; background: #142246; }
+  canvas { display: block; }
+  #hint {
+    position: fixed; left: 16px; bottom: 16px; z-index: 10;
+    padding: 6px 12px; border-radius: 6px;
+    background: rgba(20, 34, 70, 0.72); color: #f5f2ea;
+    font: 12px/1.4 system-ui, -apple-system, sans-serif;
+    letter-spacing: 0.02em; pointer-events: none;
+  }
+</style>
+<script type="importmap">{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+    "papercraft/": "./papercraft/"
+  }
+}</script>
+</head>
+<body>
+<div id="hint">Umikaze-ga-oka · Shinkai Coastal Railway (9:16 Film) · Click to enable audio</div>
+<script type="module" src="./scene.js"></script>
+</body>
+</html>
